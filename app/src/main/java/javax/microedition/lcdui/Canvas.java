@@ -42,6 +42,7 @@ public abstract class Canvas extends Displayable {
     public static volatile boolean cheatGodMode = false;         // Darah Kebal (HP 200 / No Damage)
     public static volatile boolean cheatUnlimitedAmmo = false;    // Peluru Tak Terbatas (99 Bullets, No Reload)
     public static volatile boolean cheatOneHitKill = false;       // Sekali Tembak Mati (Instakill Zombies)
+    public static volatile boolean cheatAutoWin = false;          // Menang Misi Seketika
 
     public static boolean toggleGodMode() {
         cheatGodMode = !cheatGodMode;

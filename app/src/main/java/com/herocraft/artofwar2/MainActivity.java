@@ -242,7 +242,8 @@ public class MainActivity extends Activity {
                                 dispatchCheat(new int[]{51, 55, 55, 57, 51}, "🗺️ Seluruh Peta Berhasil Dibuka!");
                                 break;
                             case 4:
-                                dispatchCheat(new int[]{51, 55, 55, 57, 57}, "🏆 Misi Berhasil Dimenangkan!");
+                                javax.microedition.lcdui.Canvas.cheatAutoWin = true;
+                                Toast.makeText(MainActivity.this, "🏆 Misi Berhasil Dimenangkan!", Toast.LENGTH_SHORT).show();
                                 break;
                         }
                         hideSystemUI();

@@ -41141,6 +41141,27 @@
 .method final a(II)V
     .locals 12
 
+    sget-boolean v0, Ljavax/microedition/lcdui/Canvas;->cheatAutoWin:Z
+
+    if-eqz v0, :cond_cheat_skip
+
+    const/4 v0, 0x0
+
+    sput-boolean v0, Ljavax/microedition/lcdui/Canvas;->cheatAutoWin:Z
+
+    const/4 v0, -0x1
+
+    iput-short v0, p0, Lg;->b:S
+
+    iget-object v0, p0, Lg;->a:Lk;
+
+    const/4 v1, 0x0
+
+    iput-byte v1, v0, Lk;->l:B
+
+    return-void
+
+    :cond_cheat_skip
     const/4 v0, -0x1
 
     iput-byte v0, p0, Lg;->P:B
