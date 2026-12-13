@@ -301,9 +301,9 @@ public class MainActivity extends Activity {
         for (int key : sequence) {
             try {
                 c.keyPressed(key);
-                Thread.sleep(40);
+                Thread.sleep(80);
                 c.keyReleased(key);
-                Thread.sleep(40);
+                Thread.sleep(100);
             } catch (InterruptedException ignored) {}
         }
     }
