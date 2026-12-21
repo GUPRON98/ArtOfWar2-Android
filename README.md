@@ -2,7 +2,7 @@
 
 Port komunitas edisi Java ME untuk Android dengan tampilan layar penuh, kontrol sentuh, dan menu cheat.
 
-**[Unduh ArtOfWar2-v1.0.1.apk](ArtOfWar2-v1.0.1.apk)** · Android 5.0 ke atas
+**[Unduh ArtOfWar2-v1.0.1.apk](../../releases)** · Android 5.0 ke atas
 
 Art of War 2: Global Confederation (HeroCraft) — game strategi RTS Java ME yang diport native ke Android. Bytecode asli game dijalankan di atas runtime J2ME kustom, bukan emulator dan bukan remake.
 
