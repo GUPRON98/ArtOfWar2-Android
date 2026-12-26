@@ -2,29 +2,27 @@
 
 Port komunitas edisi Java ME untuk Android dengan tampilan layar penuh, kontrol sentuh, dan menu cheat.
 
-**[Unduh ArtOfWar2-v1.0.1.apk](../../releases)** · Android 5.0 ke atas
+**[Unduh ArtOfWar2-v1.1.0.apk](../../releases)** · Android 5.0 ke atas
 
-Art of War 2: Global Confederation (HeroCraft) — game strategi RTS Java ME yang diport native ke Android. Bytecode asli game dijalankan di atas runtime J2ME kustom, bukan emulator dan bukan remake.
+Art of War 2: Global Confederation (HeroCraft) — game strategi RTS Java ME varian Nokia landscape yang diport native ke Android. Bytecode asli game dijalankan di atas runtime J2ME kustom, bukan emulator dan bukan remake. Fitur online/IAP asli mati offline.
 
 ## Screenshot
 
-| Menu | Gameplay |
+| Judul | Menu |
 |---|---|
-| ![Menu](screenshots/menu.png) | ![Gameplay](screenshots/gameplay.png) |
+| ![Judul](screenshots/title.png) | ![Menu](screenshots/menu.png) |
 
-| Panel Bangun | Panel Cheat |
+| Gameplay | Panel Cheat |
 |---|---|
-| ![Panel Bangun](screenshots/build-panel.png) | ![Panel Cheat](screenshots/cheat-panel.png) |
+| ![Gameplay](screenshots/gameplay.png) | ![Panel Cheat](screenshots/cheat-panel.png) |
 
 ## Fitur
 
 - Layar penuh stretch mengikuti HP yang menginstal, tanpa letterbox dan tanpa band hitam.
-- Rotasi otomatis sensor portrait dua arah.
-- Kontrol sentuh penuh bawaan game: tap unit/bangunan untuk memilih, tap area bebas untuk gerak, tap musuh untuk menyerang, drag peta untuk scroll kamera, tap radar untuk minimap.
-- Tombol Back Android state-aware: pause saat gameplay, tutup panel/kembali saat panel terbuka, resume dari pause.
-- Save RMS asli dipertahankan (campaign, pengaturan/progres, skor, custom game).
-- Tanpa izin internet. Semua fitur online/SMS dibuat mati, game bisa dimainkan offline penuh.
-- Versi v1.0.1: perbaikan kedip/flicker in-game dan tampilan belum fullscreen dari v1.0.0.
+- Rotasi otomatis sensor landscape dua arah.
+- Sentuh bawaan penuh (tap unit/bangunan, drag peta, panel bangun/latih/riset) plus tombol virtual tema militer RTS MENU dan KEMBALI, tanpa numpad.
+- Save RMS asli dipertahankan.
+- Tanpa izin internet, bisa dimainkan offline penuh, tanpa login.
 
 ## Menu Cheat
 
@@ -32,22 +30,22 @@ Tekan tombol **★ CHEAT** (bisa digeser) untuk membuka panel cheat berbahasa In
 
 - Kredit Maks ON/OFF
 - Energi Maks ON/OFF
-- Bangun Instan ON/OFF
-- Latih Instan ON/OFF
-- Riset Instan ON/OFF
+- Bangun Instan
+- Latih Instan
+- Riset Instan
 - Semua Teknologi
 - Buka Semua Peta
 - Rank Maks
 - Fog Hilang ON/OFF
-- God Mode ON/OFF
-- Damage Maks ON/OFF
+- God Mode
+- Damage Maks
 - Menang Misi Ini
 - HP Penuh Sekali
 - SEMUA CHEAT
 
 ## Instalasi dan cara pakai
 
-1. Unduh **ArtOfWar2-v1.0.1.apk** dari repo ini.
+1. Unduh **ArtOfWar2-v1.1.0.apk** dari tab Releases repo ini.
 2. Buka APK dan ikuti petunjuk pemasangan Android.
 3. Mainkan langsung, tidak perlu internet dan tidak perlu login.
 
